@@ -5,7 +5,7 @@
 I design and build **scalable backend systems** with a strong focus on **security, performance, and reliability**.  
 My work sits at the intersection of **Backend Architecture, Cybersecurity, and AI-driven automation**.
 
-I enjoy solving real-world engineering problems such as:
+I enjoy solving real-world engineering problems, such as:
 - Designing high-throughput APIs
 - Securing distributed systems
 - Automating infrastructure and workflows
